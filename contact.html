@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Filmon Ghebrezgabiher">
+    <meta name="description" content="Contact North East Resort to plan your dream vacation. Reach out with questions or special requests.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North East Resort | Contact</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.obf.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="hero">
+        <header>
+            <h1><a href="index.html">North East Resort</a></h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">Accommodations</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+    </section>
+
+    <main>
+  <section class="contact-section">
+    <div class="contact-left">
+        <div class="contact-intro">
+          <h2>Contact Us</h2>
+          <p>Please reach out to us with any questions or concerns. We are happy to help you plan your dream vacation with us!</p>
+          <p class="required-note">Required fields marked with a *</p>
+        </div>
+
+
+      <figure class="contact-figure">
+        <img src="images/swiss-peak.jpg"
+             alt="Snow-covered mountain peak with pine trees and river below">
+      </figure>
+    </div>
+
+    <form action="https://wp.zybooks.com/form-viewer.php" method="post">
+      <label for="fullname">Full Name *</label>
+      <input type="text" id="fullname" name="fullname" required>
+
+      <label for="email">Email Address *</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone Number *</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <fieldset class="radio-fieldset">
+        <legend>Preferred Contact Method *</legend>
+        <div class="radio-group">
+          <label><input type="radio" name="contact-method" value="email" required> Email</label>
+          <label><input type="radio" name="contact-method" value="phone"> Phone</label>
+        </div>
+      </fieldset>
+
+      <label for="comments">Comments *</label>
+      <textarea id="comments" name="comments" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+</main>
+
+
+    <footer>
+        <p>&copy; 2025 - North East Resort</p>
+        <p>This site is for educational purposes only</p>
+    </footer>
+</body>
+</html>
